@@ -1,0 +1,171 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Fresh Guacamole Recipe - Tasty Recipes</title>
+    <link rel="stylesheet" href="../css/style.css">
+    <link rel="stylesheet" href="../css/responsive.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <header>
+        <div class="container">
+            <nav>
+                <a href="../index.html" class="logo">
+                    <i class="fas fa-utensils"></i>
+                    <span>TastyRecipes</span>
+                </a>
+                <button class="mobile-menu-btn" id="mobileMenuBtn">
+                    <i class="fas fa-bars"></i>
+                </button>
+                <ul class="nav-links" id="navLinks">
+                    <li><a href="../index.html">Home</a></li>
+                    <li><a href="../categories/vegetarian.html">Vegetarian</a></li>
+                    <li><a href="../categories/desserts.html">Desserts</a></li>
+                    <li><a href="../categories/quick-meals.html">Quick Meals</a></li>
+                    <li><a href="../categories/main-courses.html">Main Courses</a></li>
+                    <li><a href="../about.html">About</a></li>
+                    <li><a href="../contact.html">Contact</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main class="container">
+        <div class="recipe-header">
+            <h1>Fresh Guacamole</h1>
+            <p>Quick and easy homemade guacamole with fresh avocado and lime</p>
+            <div class="recipe-stats">
+                <span><i class="fas fa-clock"></i> Prep: 10 min | Cook: 0 min</span>
+                <span><i class="fas fa-user-friends"></i> Serves: 4-6</span>
+                <span><i class="fas fa-fire"></i> Difficulty: Easy</span>
+                <span><i class="fas fa-utensils"></i> Category: Appetizer</span>
+            </div>
+            <div style="display: flex; gap: 1rem; margin-top: 1.5rem;">
+                <button class="btn" onclick="printRecipe()">
+                    <i class="fas fa-print"></i> Print Recipe
+                </button>
+                <button class="btn btn-secondary" onclick="toggleFavorite(3)">
+                    <i class="fas fa-heart"></i> Save to Favorites
+                </button>
+            </div>
+        </div>
+
+        <div class="recipe-main">
+            <div class="instructions">
+                <h2>Instructions</h2>
+                <ol>
+                    <li>Cut avocados in half, remove pits, and scoop flesh into a medium bowl.</li>
+                    <li>Mash avocados with a fork until you reach your desired consistency (chunky or smooth).</li>
+                    <li>Add lime juice, salt, and cumin to the mashed avocado and stir to combine.</li>
+                    <li>Fold in diced onion, cilantro, tomatoes, and jalapeño (if using).</li>
+                    <li>Taste and adjust seasoning, adding more salt or lime juice if needed.</li>
+                    <li>Cover with plastic wrap, pressing it directly onto the surface of the guacamole to prevent browning.</li>
+                    <li>Refrigerate for 30 minutes to allow flavors to meld, or serve immediately.</li>
+                    <li>Serve with tortilla chips, on tacos, or as a topping for various dishes.</li>
+                </ol>
+                
+                <h2 style="margin-top: 2rem;">Tips & Notes</h2>
+                <ul style="list-style: none; padding-left: 0;">
+                    <li style="margin-bottom: 0.5rem;"><i class="fas fa-lightbulb" style="color: var(--secondary-color);"></i> Use ripe avocados that yield slightly to gentle pressure</li>
+                    <li style="margin-bottom: 0.5rem;"><i class="fas fa-lightbulb" style="color: var(--secondary-color);"></i> Lime juice not only adds flavor but also helps prevent browning</li>
+                    <li style="margin-bottom: 0.5rem;"><i class="fas fa-lightbulb" style="color: var(--secondary-color);"></i> For less spice, remove seeds and membranes from the jalapeño</li>
+                    <li><i class="fas fa-lightbulb" style="color: var(--secondary-color);"></i> Leftovers can be stored with plastic wrap directly on the surface for 1-2 days</li>
+                </ul>
+                
+                <h2 style="margin-top: 2rem;">Variations</h2>
+                <ul style="list-style: none; padding-left: 0;">
+                    <li style="margin-bottom: 0.5rem;"><i class="fas fa-arrow-right" style="color: var(--secondary-color);"></i> <strong>Spicy:</strong> Add additional jalapeños or a dash of hot sauce</li>
+                    <li style="margin-bottom: 0.5rem;"><i class="fas fa-arrow-right" style="color: var(--secondary-color);"></i> <strong>Creamy:</strong> Stir in 2 tablespoons of sour cream or Greek yogurt</li>
+                    <li><i class="fas fa-arrow-right" style="color: var(--secondary-color);"></i> <strong>Fruity:</strong> Add diced mango or pineapple for a sweet twist</li>
+                </ul>
+            </div>
+
+            <div class="ingredients">
+                <h2>Ingredients</h2>
+                <ul>
+                    <li>3 ripe avocados</li>
+                    <li>1 lime, juiced (about 2 tablespoons)</li>
+                    <li>½ teaspoon salt, or to taste</li>
+                    <li>½ teaspoon ground cumin</li>
+                    <li>½ medium red onion, finely diced</li>
+                    <li>½ cup fresh cilantro, chopped</li>
+                    <li>2 Roma tomatoes, seeded and diced</li>
+                    <li>1 jalapeño pepper, seeded and minced (optional)</li>
+                    <li>1 clove garlic, minced (optional)</li>
+                    <li>Tortilla chips for serving</li>
+                </ul>
+                
+                <h2 style="margin-top: 2rem;">Nutrition Information</h2>
+                <div style="background: #f8f9fa; padding: 1rem; border-radius: var(--border-radius);">
+                    <p style="margin-bottom: 0.5rem;"><strong>Per serving (¼ cup):</strong> 120 calories</p>
+                    <p style="margin-bottom: 0.5rem;"><strong>Protein:</strong> 2g | <strong>Carbs:</strong> 8g | <strong>Fat:</strong> 10g</p>
+                    <p><strong>Fiber:</strong> 5g | <strong>Sugar:</strong> 1g</p>
+                </div>
+                
+                <h2 style="margin-top: 2rem;">Serving Suggestions</h2>
+                <ul style="list-style: none; padding-left: 0;">
+                    <li style="margin-bottom: 0.5rem;"><i class="fas fa-check" style="color: var(--secondary-color);"></i> With tortilla chips as an appetizer</li>
+                    <li style="margin-bottom: 0.5rem;"><i class="fas fa-check" style="color: var(--secondary-color);"></i> As a topping for tacos, burritos, or nachos</li>
+                    <li style="margin-bottom: 0.5rem;"><i class="fas fa-check" style="color: var(--secondary-color);"></i> Spread on sandwiches or burgers</li>
+                    <li><i class="fas fa-check" style="color: var(--secondary-color);"></i> As a side dish with grilled meats or fish</li>
+                </ul>
+            </div>
+        </div>
+
+        <div style="background: white; padding: 2rem; border-radius: var(--border-radius); box-shadow: var(--shadow); margin: 3rem 0;">
+            <h2 style="color: var(--primary-color); margin-bottom: 1.5rem;">Similar Appetizers</h2>
+            <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 1.5rem;">
+                <a href="pasta-carbonara.html" style="text-decoration: none; color: inherit;">
+                    <div style="background: #f8f9fa; padding: 1.5rem; border-radius: var(--border-radius); text-align: center; transition: var(--transition);">
+                        <div style="font-size: 2rem; color: var(--primary-color); margin-bottom: 0.5rem;">
+                            <i class="fas fa-pasta"></i>
+                        </div>
+                        <h3>Pasta Carbonara</h3>
+                        <p style="color: var(--text-light); font-size: 0.9rem;">Classic Italian pasta dish</p>
+                    </div>
+                </a>
+                <a href="greek-salad.html" style="text-decoration: none; color: inherit;">
+                    <div style="background: #f8f9fa; padding: 1.5rem; border-radius: var(--border-radius); text-align: center; transition: var(--transition);">
+                        <div style="font-size: 2rem; color: var(--primary-color); margin-bottom: 0.5rem;">
+                            <i class="fas fa-leaf"></i>
+                        </div>
+                        <h3>Greek Salad</h3>
+                        <p style="color: var(--text-light); font-size: 0.9rem;">Fresh Mediterranean salad</p>
+                    </div>
+                </a>
+            </div>
+        </div>
+    </main>
+
+    <footer>
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3>TastyRecipes</h3>
+                    <p>Discover, cook, and enjoy delicious recipes from around the world.</p>
+                </div>
+                <div class="footer-section">
+                    <h3>Quick Links</h3>
+                    <ul class="footer-links">
+                        <li><a href="../index.html">Home</a></li>
+                        <li><a href="../about.html">About Us</a></li>
+                        <li><a href="../contact.html">Contact</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h3>Contact Info</h3>
+                    <p><i class="fas fa-map-marker-alt"></i> 123 Recipe Street, Food City</p>
+                    <p><i class="fas fa-envelope"></i> info@tastyrecipes.com</p>
+                </div>
+            </div>
+            <div class="copyright">
+                <p>&copy; 2025 TastyRecipes. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="../js/script.js"></script>
+</body>
+</html>

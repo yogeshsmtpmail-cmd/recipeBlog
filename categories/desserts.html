@@ -1,0 +1,203 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dessert Recipes - Tasty Recipes</title>
+    <link rel="stylesheet" href="../css/style.css">
+    <link rel="stylesheet" href="../css/responsive.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <header>
+        <div class="container">
+            <nav>
+                <a href="../index.html" class="logo">
+                    <i class="fas fa-utensils"></i>
+                    <span>TastyRecipes</span>
+                </a>
+                <button class="mobile-menu-btn" id="mobileMenuBtn">
+                    <i class="fas fa-bars"></i>
+                </button>
+                <ul class="nav-links" id="navLinks">
+                    <li><a href="../index.html">Home</a></li>
+                    <li><a href="vegetarian.html">Vegetarian</a></li>
+                    <li><a href="desserts.html" class="active">Desserts</a></li>
+                    <li><a href="quick-meals.html">Quick Meals</a></li>
+                    <li><a href="main-courses.html">Main Courses</a></li>
+                    <li><a href="../about.html">About</a></li>
+                    <li><a href="../contact.html">Contact</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main class="container">
+        <div class="recipe-header">
+            <h1>Dessert Recipes</h1>
+            <p>Sweet treats, baked goods, and decadent delights for every occasion</p>
+        </div>
+
+        <div style="margin: 2rem 0;">
+            <div style="background: white; padding: 2rem; border-radius: var(--border-radius); box-shadow: var(--shadow); margin-bottom: 2rem;">
+                <h2 style="color: var(--primary-color); margin-bottom: 1rem;">Sweet Indulgence</h2>
+                <p>From quick cookies to elaborate cakes, our dessert collection has something for every sweet tooth. Whether you're baking for a special occasion or just want a little treat, you'll find the perfect recipe here. Many of our desserts include options for different dietary needs.</p>
+            </div>
+
+            <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); gap: 2rem; margin: 2rem 0;">
+                <div style="background: linear-gradient(135deg, #E91E63, #F48FB1); color: white; padding: 1.5rem; border-radius: var(--border-radius); text-align: center;">
+                    <i class="fas fa-birthday-cake" style="font-size: 2.5rem; margin-bottom: 1rem;"></i>
+                    <h3>Special Occasions</h3>
+                    <p>Birthday cakes, holiday treats, and celebration desserts</p>
+                </div>
+                <div style="background: linear-gradient(135deg, #9C27B0, #CE93D8); color: white; padding: 1.5rem; border-radius: var(--border-radius); text-align: center;">
+                    <i class="fas fa-cookie-bite" style="font-size: 2.5rem; margin-bottom: 1rem;"></i>
+                    <h3>Quick Treats</h3>
+                    <p>30 minutes or less from start to finish</p>
+                </div>
+                <div style="background: linear-gradient(135deg, #FF5722, #FFAB91); color: white; padding: 1.5rem; border-radius: var(--border-radius); text-align: center;">
+                    <i class="fas fa-leaf" style="font-size: 2.5rem; margin-bottom: 1rem;"></i>
+                    <h3>Dietary Options</h3>
+                    <p>Gluten-free, dairy-free, and vegan desserts</p>
+                </div>
+            </div>
+        </div>
+
+        <h2 style="margin: 3rem 0 1.5rem;">Dessert Collection</h2>
+        <div class="recipes-grid">
+            <article class="recipe-card">
+                <img src="../images/chocolate-cake.jpg" alt="Chocolate Lava Cake" class="recipe-image">
+                <div class="recipe-content">
+                    <h3 class="recipe-title">Chocolate Lava Cake</h3>
+                    <div class="recipe-meta">
+                        <span><i class="fas fa-clock"></i> 25 min</span>
+                        <span><i class="fas fa-fire"></i> Easy</span>
+                        <span><i class="fas fa-utensils"></i> Dessert</span>
+                    </div>
+                    <p class="recipe-description">Decadent chocolate cake with a molten center, perfect for chocolate lovers.</p>
+                    <a href="../recipes/chocolate-cake.html" class="btn">View Recipe</a>
+                </div>
+            </article>
+
+            <article class="recipe-card">
+                <img src="https://images.unsplash.com/photo-1563729784474-d77dbb933a9e" alt="Chocolate Chip Cookies" class="recipe-image">
+                <div class="recipe-content">
+                    <h3 class="recipe-title">Classic Chocolate Chip Cookies</h3>
+                    <div class="recipe-meta">
+                        <span><i class="fas fa-clock"></i> 30 min</span>
+                        <span><i class="fas fa-fire"></i> Easy</span>
+                        <span><i class="fas fa-utensils"></i> Cookies</span>
+                    </div>
+                    <p class="recipe-description">Soft and chewy cookies loaded with chocolate chips - the perfect classic treat.</p>
+                    <a href="#" class="btn">View Recipe</a>
+                </div>
+            </article>
+
+            <article class="recipe-card">
+                <img src="https://images.unsplash.com/photo-1578985545062-69928b1d9587" alt="Cheesecake" class="recipe-image">
+                <div class="recipe-content">
+                    <h3 class="recipe-title">New York Cheesecake</h3>
+                    <div class="recipe-meta">
+                        <span><i class="fas fa-clock"></i> 4 hours</span>
+                        <span><i class="fas fa-fire"></i> Medium</span>
+                        <span><i class="fas fa-utensils"></i> Cake</span>
+                    </div>
+                    <p class="recipe-description">Creamy, rich cheesecake with a graham cracker crust and berry topping.</p>
+                    <a href="#" class="btn">View Recipe</a>
+                </div>
+            </article>
+
+            <article class="recipe-card">
+                <img src="https://images.unsplash.com/photo-1565958011703-44f9829ba187" alt="Apple Pie" class="recipe-image">
+                <div class="recipe-content">
+                    <h3 class="recipe-title">Apple Pie</h3>
+                    <div class="recipe-meta">
+                        <span><i class="fas fa-clock"></i> 1.5 hours</span>
+                        <span><i class="fas fa-fire"></i> Medium</span>
+                        <span><i class="fas fa-utensils"></i> Pie</span>
+                    </div>
+                    <p class="recipe-description">Classic American apple pie with flaky crust and cinnamon-spiced filling.</p>
+                    <a href="#" class="btn">View Recipe</a>
+                </div>
+            </article>
+
+            <article class="recipe-card">
+                <img src="https://images.unsplash.com/photo-1519861531473-920034658307" alt="Tiramisu" class="recipe-image">
+                <div class="recipe-content">
+                    <h3 class="recipe-title">Tiramisu</h3>
+                    <div class="recipe-meta">
+                        <span><i class="fas fa-clock"></i> 40 min + chilling</span>
+                        <span><i class="fas fa-fire"></i> Medium</span>
+                        <span><i class="fas fa-utensils"></i> Italian</span>
+                    </div>
+                    <p class="recipe-description">Classic Italian dessert with layers of coffee-soaked ladyfingers and mascarpone cream.</p>
+                    <a href="#" class="btn">View Recipe</a>
+                </div>
+            </article>
+
+            <article class="recipe-card">
+                <img src="https://images.unsplash.com/photo-1551024506-0bccd828d307" alt="Ice Cream" class="recipe-image">
+                <div class="recipe-content">
+                    <h3 class="recipe-title">Homemade Vanilla Ice Cream</h3>
+                    <div class="recipe-meta">
+                        <span><i class="fas fa-clock"></i> 35 min + freezing</span>
+                        <span><i class="fas fa-fire"></i> Easy</span>
+                        <span><i class="fas fa-utensils"></i> Frozen</span>
+                    </div>
+                    <p class="recipe-description">Creamy homemade ice cream with real vanilla beans - no ice cream maker needed!</p>
+                    <a href="#" class="btn">View Recipe</a>
+                </div>
+            </article>
+        </div>
+
+        <div style="background: #f8f9fa; padding: 2rem; border-radius: var(--border-radius); margin: 3rem 0; text-align: center;">
+            <h2 style="color: var(--primary-color); margin-bottom: 1rem;">Dessert Tips</h2>
+            <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 2rem; text-align: left; margin-top: 1.5rem;">
+                <div>
+                    <h3 style="color: var(--dark-color); margin-bottom: 0.5rem;"><i class="fas fa-temperature-high" style="color: var(--primary-color);"></i> Baking Temperature</h3>
+                    <p>Always preheat your oven for at least 15-20 minutes before baking for consistent results.</p>
+                </div>
+                <div>
+                    <h3 style="color: var(--dark-color); margin-bottom: 0.5rem;"><i class="fas fa-ruler-combined" style="color: var(--primary-color);"></i> Measure Accurately</h3>
+                    <p>Use proper measuring cups and spoons, especially for baking where precision matters.</p>
+                </div>
+                <div>
+                    <h3 style="color: var(--dark-color); margin-bottom: 0.5rem;"><i class="fas fa-clock" style="color: var(--primary-color);"></i> Room Temperature</h3>
+                    <p>Let eggs, butter, and dairy come to room temperature for better mixing and texture.</p>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <footer>
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3>TastyRecipes</h3>
+                    <p>Discover, cook, and enjoy delicious recipes from around the world.</p>
+                </div>
+                <div class="footer-section">
+                    <h3>Quick Links</h3>
+                    <ul class="footer-links">
+                        <li><a href="../index.html">Home</a></li>
+                        <li><a href="../about.html">About Us</a></li>
+                        <li><a href="../contact.html">Contact</a></li>
+                        <li><a href="vegetarian.html">Vegetarian Recipes</a></li>
+                        <li><a href="desserts.html">Dessert Recipes</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h3>Contact Info</h3>
+                    <p><i class="fas fa-map-marker-alt"></i> 123 Recipe Street, Food City</p>
+                    <p><i class="fas fa-envelope"></i> info@tastyrecipes.com</p>
+                </div>
+            </div>
+            <div class="copyright">
+                <p>&copy; 2025 TastyRecipes. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="../js/script.js"></script>
+</body>
+</html>

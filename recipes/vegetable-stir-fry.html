@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Vegetable Stir Fry Recipe - Tasty Recipes</title>
+    <link rel="stylesheet" href="../css/style.css">
+    <link rel="stylesheet" href="../css/responsive.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <header>
+        <div class="container">
+            <nav>
+                <a href="../index.html" class="logo">
+                    <i class="fas fa-utensils"></i>
+                    <span>TastyRecipes</span>
+                </a>
+                <button class="mobile-menu-btn" id="mobileMenuBtn">
+                    <i class="fas fa-bars"></i>
+                </button>
+                <ul class="nav-links" id="navLinks">
+                    <li><a href="../index.html">Home</a></li>
+                    <li><a href="../categories/vegetarian.html">Vegetarian</a></li>
+                    <li><a href="../categories/desserts.html">Desserts</a></li>
+                    <li><a href="../categories/quick-meals.html">Quick Meals</a></li>
+                    <li><a href="../categories/main-courses.html">Main Courses</a></li>
+                    <li><a href="../about.html">About</a></li>
+                    <li><a href="../contact.html">Contact</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main class="container">
+        <div class="recipe-header">
+            <h1>Vegetable Stir Fry</h1>
+            <p>Colorful vegetables stir-fried in a savory Asian-inspired sauce</p>
+            <div class="recipe-stats">
+                <span><i class="fas fa-clock"></i> Prep: 15 min | Cook: 10 min</span>
+                <span><i class="fas fa-user-friends"></i> Serves: 4</span>
+                <span><i class="fas fa-fire"></i> Difficulty: Easy</span>
+                <span><i class="fas fa-utensils"></i> Category: Main Course</span>
+            </div>
+            <div style="display: flex; gap: 1rem; margin-top: 1.5rem;">
+                <button class="btn" onclick="printRecipe()">
+                    <i class="fas fa-print"></i> Print Recipe
+                </button>
+                <button class="btn btn-secondary" onclick="toggleFavorite(4)">
+                    <i class="fas fa-heart"></i> Save to Favorites
+                </button>
+                <button class="btn" onclick="startTimer(10)">
+                    <i class="fas fa-clock"></i> Start Timer
+                </button>
+            </div>
+        </div>
+
+        <div class="recipe-main">
+            <div class="instructions">
+                <h2>Instructions</h2>
+                <ol>
+                    <li>Prepare all vegetables by washing and cutting them into uniform pieces.</li>
+                    <li>In a small bowl, whisk together soy sauce, sesame oil, rice vinegar, honey, ginger, garlic, and cornstarch slurry. Set aside.</li>
+                    <li>Heat vegetable oil in a large wok or skillet over high heat until shimmering.</li>
+                    <li>Add carrots and broccoli first, stir-frying for 2-3 minutes until they start to soften.</li>
+                    <li>Add bell peppers, snap peas, and mushrooms. Continue stir-frying for another 2-3 minutes.</li>
+                    <li>Push vegetables to the side and add the sauce mixture to the center of the wok.</li>
+                    <li>Cook the sauce for 1-2 minutes until it thickens, then toss with the vegetables.</li>
+                    <li>Add green onions and toss to combine.</li>
+                    <li>Serve immediately over cooked rice or noodles, garnished with sesame seeds.</li>
+                </ol>
+                
+                <h2 style="margin-top: 2rem;">Tips & Notes</h2>
+                <ul style="list-style: none; padding-left: 0;">
+                    <li style="margin-bottom: 0.5rem;"><i class="fas fa-lightbulb" style="color: var(--secondary-color);"></i> Cut vegetables uniformly for even cooking</li>
+                    <li style="margin-bottom: 0.5rem;"><i class="fas fa-lightbulb" style="color: var(--secondary-color);"></i> Have all ingredients prepped before starting to cook - stir-frying goes quickly</li>
+                    <li style="margin-bottom: 0.5rem;"><i class="fas fa-lightbulb" style="color: var(--secondary-color);"></i> Use high heat and keep vegetables moving for best texture</li>
+                    <li><i class="fas fa-lightbulb" style="color: var(--secondary-color);"></i> For extra protein, add tofu, chicken, shrimp, or beef</li>
+                </ul>
+            </div>
+
+            <div class="ingredients">
+                <h2>Ingredients</h2>
+                <ul>
+                    <li>2 tablespoons vegetable oil</li>
+                    <li>1 cup broccoli florets</li>
+                    <li>1 cup sliced carrots</li>
+                    <li>1 red bell pepper, sliced</li>
+                    <li>1 yellow bell pepper, sliced</li>
+                    <li>1 cup snap peas</li>
+                    <li>1 cup sliced mushrooms</li>
+                    <li>3 cloves garlic, minced</li>
+                    <li>1 tablespoon fresh ginger, grated</li>
+                    <li>¼ cup soy sauce</li>
+                    <li>2 tablespoons rice vinegar</li>
+                    <li>1 tablespoon honey or maple syrup</li>
+                    <li>1 tablespoon sesame oil</li>
+                    <li>1 tablespoon cornstarch mixed with 2 tablespoons water</li>
+                    <li>2 green onions, sliced</li>
+                    <li>Sesame seeds for garnish</li>
+                    <li>Cooked rice or noodles for serving</li>
+                </ul>
+                
+                <h2 style="margin-top: 2rem;">Nutrition Information</h2>
+                <div style="background: #f8f9fa; padding: 1rem; border-radius: var(--border-radius);">
+                    <p style="margin-bottom: 0.5rem;"><strong>Per serving (with rice):</strong> 320 calories</p>
+                    <p style="margin-bottom: 0.5rem;"><strong>Protein:</strong> 8g | <strong>Carbs:</strong> 45g | <strong>Fat:</strong> 12g</p>
+                    <p><strong>Fiber:</strong> 6g | <strong>Sugar:</strong> 10g</p>
+                </div>
+                
+                <h2 style="margin-top: 2rem;">Customization Ideas</h2>
+                <ul style="list-style: none; padding-left: 0;">
+                    <li style="margin-bottom: 0.5rem;"><i class="fas fa-plus" style="color: var(--secondary-color);"></i> <strong>Spicy:</strong> Add red pepper flakes or sriracha to the sauce</li>
+                    <li style="margin-bottom: 0.5rem;"><i class="fas fa-plus" style="color: var(--secondary-color);"></i> <strong>Protein:</strong> Add tofu, chicken, shrimp, or beef strips</li>
+                    <li><i class="fas fa-plus" style="color: var(--secondary-color);"></i> <strong>Veggies:</strong> Try zucchini, baby corn, water chestnuts, or bok choy</li>
+                </ul>
+            </div>
+        </div>
+    </main>
+
+    <footer>
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3>TastyRecipes</h3>
+                    <p>Discover, cook, and enjoy delicious recipes from around the world.</p>
+                </div>
+                <div class="footer-section">
+                    <h3>Quick Links</h3>
+                    <ul class="footer-links">
+                        <li><a href="../index.html">Home</a></li>
+                        <li><a href="../about.html">About Us</a></li>
+                        <li><a href="../contact.html">Contact</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h3>Contact Info</h3>
+                    <p><i class="fas fa-map-marker-alt"></i> 123 Recipe Street, Food City</p>
+                    <p><i class="fas fa-envelope"></i> info@tastyrecipes.com</p>
+                </div>
+            </div>
+            <div class="copyright">
+                <p>&copy; 2025 TastyRecipes. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="../js/script.js"></script>
+</body>
+</html>

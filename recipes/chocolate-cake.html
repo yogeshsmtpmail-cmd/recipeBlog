@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Chocolate Lava Cake Recipe - Tasty Recipes</title>
+    <link rel="stylesheet" href="../css/style.css">
+    <link rel="stylesheet" href="../css/responsive.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <header>
+        <div class="container">
+            <nav>
+                <a href="../index.html" class="logo">
+                    <i class="fas fa-utensils"></i>
+                    <span>TastyRecipes</span>
+                </a>
+                <button class="mobile-menu-btn" id="mobileMenuBtn">
+                    <i class="fas fa-bars"></i>
+                </button>
+                <ul class="nav-links" id="navLinks">
+                    <li><a href="../index.html">Home</a></li>
+                    <li><a href="../categories/vegetarian.html">Vegetarian</a></li>
+                    <li><a href="../categories/desserts.html">Desserts</a></li>
+                    <li><a href="../categories/quick-meals.html">Quick Meals</a></li>
+                    <li><a href="../categories/main-courses.html">Main Courses</a></li>
+                    <li><a href="../about.html">About</a></li>
+                    <li><a href="../contact.html">Contact</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main class="container">
+        <div class="recipe-header">
+            <h1>Chocolate Lava Cake</h1>
+            <p>Decadent chocolate cake with a molten center, perfect for chocolate lovers</p>
+            <div class="recipe-stats">
+                <span><i class="fas fa-clock"></i> Prep: 15 min | Cook: 12 min</span>
+                <span><i class="fas fa-user-friends"></i> Serves: 4</span>
+                <span><i class="fas fa-fire"></i> Difficulty: Easy</span>
+                <span><i class="fas fa-utensils"></i> Category: Dessert</span>
+            </div>
+            <div style="display: flex; gap: 1rem; margin-top: 1.5rem;">
+                <button class="btn" onclick="printRecipe()">
+                    <i class="fas fa-print"></i> Print Recipe
+                </button>
+                <button class="btn btn-secondary" onclick="toggleFavorite(2)">
+                    <i class="fas fa-heart"></i> Save to Favorites
+                </button>
+                <button class="btn" onclick="startTimer(12)">
+                    <i class="fas fa-clock"></i> Start Timer
+                </button>
+            </div>
+        </div>
+
+        <div class="recipe-main">
+            <div class="instructions">
+                <h2>Instructions</h2>
+                <ol>
+                    <li>Preheat oven to 425°F (220°C). Grease 4 ramekins with butter and dust with cocoa powder.</li>
+                    <li>Melt chocolate and butter together in a heatproof bowl set over a pot of simmering water, stirring until smooth.</li>
+                    <li>In a separate bowl, beat eggs, egg yolks, and sugar until thick and pale yellow.</li>
+                    <li>Fold the melted chocolate mixture into the egg mixture until well combined.</li>
+                    <li>Sift in flour and gently fold until just incorporated.</li>
+                    <li>Divide the batter evenly among the prepared ramekins.</li>
+                    <li>Place ramekins on a baking sheet and bake for 12-14 minutes, until the edges are set but the center is still soft.</li>
+                    <li>Let cool for 1 minute, then run a knife around the edges and invert onto serving plates.</li>
+                    <li>Serve immediately dusted with powdered sugar and with ice cream on the side.</li>
+                </ol>
+                
+                <h2 style="margin-top: 2rem;">Tips & Notes</h2>
+                <ul style="list-style: none; padding-left: 0;">
+                    <li style="margin-bottom: 0.5rem;"><i class="fas fa-lightbulb" style="color: var(--secondary-color);"></i> Use high-quality dark chocolate (70% cocoa) for best flavor</li>
+                    <li style="margin-bottom: 0.5rem;"><i class="fas fa-lightbulb" style="color: var(--secondary-color);"></i> Don't overbake - the center should be liquid when you cut into it</li>
+                    <li style="margin-bottom: 0.5rem;"><i class="fas fa-lightbulb" style="color: var(--secondary-color);"></i> Can be prepared in advance and refrigerated until ready to bake</li>
+                </ul>
+            </div>
+
+            <div class="ingredients">
+                <h2>Ingredients</h2>
+                <ul>
+                    <li>200g dark chocolate (70% cocoa)</li>
+                    <li>100g unsalted butter</li>
+                    <li>2 large eggs</li>
+                    <li>2 large egg yolks</li>
+                    <li>100g granulated sugar</li>
+                    <li>60g all-purpose flour</li>
+                    <li>Pinch of salt</li>
+                    <li>Cocoa powder for dusting</li>
+                    <li>Powdered sugar for dusting</li>
+                    <li>Vanilla ice cream for serving</li>
+                </ul>
+                
+                <h2 style="margin-top: 2rem;">Nutrition Information</h2>
+                <div style="background: #f8f9fa; padding: 1rem; border-radius: var(--border-radius);">
+                    <p style="margin-bottom: 0.5rem;"><strong>Per serving:</strong> 480 calories</p>
+                    <p style="margin-bottom: 0.5rem;"><strong>Protein:</strong> 8g | <strong>Carbs:</strong> 45g | <strong>Fat:</strong> 32g</p>
+                    <p><strong>Fiber:</strong> 4g | <strong>Sugar:</strong> 32g</p>
+                </div>
+                
+                <h2 style="margin-top: 2rem;">Equipment Needed</h2>
+                <ul style="list-style: none; padding-left: 0;">
+                    <li style="margin-bottom: 0.5rem;"><i class="fas fa-check" style="color: var(--secondary-color);"></i> 4 ramekins (6 oz each)</li>
+                    <li style="margin-bottom: 0.5rem;"><i class="fas fa-check" style="color: var(--secondary-color);"></i> Mixing bowls</li>
+                    <li style="margin-bottom: 0.5rem;"><i class="fas fa-check" style="color: var(--secondary-color);"></i> Whisk or electric mixer</li>
+                    <li><i class="fas fa-check" style="color: var(--secondary-color);"></i> Double boiler or heatproof bowl</li>
+                </ul>
+            </div>
+        </div>
+    </main>
+
+    <footer>
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3>TastyRecipes</h3>
+                    <p>Discover, cook, and enjoy delicious recipes from around the world.</p>
+                </div>
+                <div class="footer-section">
+                    <h3>Quick Links</h3>
+                    <ul class="footer-links">
+                        <li><a href="../index.html">Home</a></li>
+                        <li><a href="../about.html">About Us</a></li>
+                        <li><a href="../contact.html">Contact</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h3>Contact Info</h3>
+                    <p><i class="fas fa-map-marker-alt"></i> 123 Recipe Street, Food City</p>
+                    <p><i class="fas fa-envelope"></i> info@tastyrecipes.com</p>
+                </div>
+            </div>
+            <div class="copyright">
+                <p>&copy; 2025 TastyRecipes. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="../js/script.js"></script>
+</body>
+</html>

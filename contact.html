@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact Us - Tasty Recipes</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/responsive.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <header>
+        <div class="container">
+            <nav>
+                <a href="index.html" class="logo">
+                    <i class="fas fa-utensils"></i>
+                    <span>TastyRecipes</span>
+                </a>
+                <button class="mobile-menu-btn" id="mobileMenuBtn">
+                    <i class="fas fa-bars"></i>
+                </button>
+                <ul class="nav-links" id="navLinks">
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="categories/vegetarian.html">Vegetarian</a></li>
+                    <li><a href="categories/desserts.html">Desserts</a></li>
+                    <li><a href="categories/quick-meals.html">Quick Meals</a></li>
+                    <li><a href="categories/main-courses.html">Main Courses</a></li>
+                    <li><a href="about.html">About</a></li>
+                    <li><a href="contact.html" class="active">Contact</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main class="container">
+        <div class="recipe-header">
+            <h1>Contact Us</h1>
+            <p>We'd love to hear from you! Get in touch with our team.</p>
+        </div>
+
+        <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 3rem; margin: 3rem 0;">
+            <div style="background: white; padding: 2rem; border-radius: var(--border-radius); box-shadow: var(--shadow);">
+                <h2 style="color: var(--primary-color); margin-bottom: 1.5rem;">Get in Touch</h2>
+                <form id="contactForm">
+                    <div class="form-group">
+                        <label for="name">Full Name *</label>
+                        <input type="text" id="name" name="name" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="email">Email Address *</label>
+                        <input type="email" id="email" name="email" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="subject">Subject</label>
+                        <select id="subject" name="subject">
+                            <option value="">Select a topic</option>
+                            <option value="recipe">Recipe Question</option>
+                            <option value="technical">Technical Issue</option>
+                            <option value="partnership">Partnership Inquiry</option>
+                            <option value="feedback">Feedback</option>
+                            <option value="other">Other</option>
+                        </select>
+                    </div>
+                    <div class="form-group">
+                        <label for="message">Message *</label>
+                        <textarea id="message" name="message" required></textarea>
+                    </div>
+                    <button type="submit" class="btn">Send Message</button>
+                </form>
+            </div>
+
+            <div>
+                <div style="background: white; padding: 2rem; border-radius: var(--border-radius); box-shadow: var(--shadow); margin-bottom: 2rem;">
+                    <h2 style="color: var(--primary-color); margin-bottom: 1.5rem;">Contact Information</h2>
+                    <div style="margin-bottom: 1.5rem;">
+                        <h3 style="color: var(--dark-color); margin-bottom: 0.5rem;"><i class="fas fa-map-marker-alt" style="color: var(--primary-color); margin-right: 10px;"></i> Our Office</h3>
+                        <p>123 Recipe Street<br>Food City, FC 12345<br>United States</p>
+                    </div>
+                    <div style="margin-bottom: 1.5rem;">
+                        <h3 style="color: var(--dark-color); margin-bottom: 0.5rem;"><i class="fas fa-phone" style="color: var(--primary-color); margin-right: 10px;"></i> Phone</h3>
+                        <p>(123) 456-7890<br>Mon-Fri, 9:00 AM - 6:00 PM EST</p>
+                    </div>
+                    <div>
+                        <h3 style="color: var(--dark-color); margin-bottom: 0.5rem;"><i class="fas fa-envelope" style="color: var(--primary-color); margin-right: 10px;"></i> Email</h3>
+                        <p>info@tastyrecipes.com<br>support@tastyrecipes.com</p>
+                    </div>
+                </div>
+
+                <div style="background: white; padding: 2rem; border-radius: var(--border-radius); box-shadow: var(--shadow);">
+                    <h2 style="color: var(--primary-color); margin-bottom: 1.5rem;">Frequently Asked Questions</h2>
+                    <div style="margin-bottom: 1rem;">
+                        <h3 style="color: var(--dark-color); margin-bottom: 0.5rem; font-size: 1.1rem;">Can I submit my own recipe?</h3>
+                        <p style="color: var(--text-light);">Yes! We love featuring recipes from our community. Email us your recipe with photos.</p>
+                    </div>
+                    <div style="margin-bottom: 1rem;">
+                        <h3 style="color: var(--dark-color); margin-bottom: 0.5rem; font-size: 1.1rem;">How do I get featured?</h3>
+                        <p style="color: var(--text-light);">Share your cooking photos on Instagram with #TastyRecipes for a chance to be featured.</p>
+                    </div>
+                    <div>
+                        <h3 style="color: var(--dark-color); margin-bottom: 0.5rem; font-size: 1.1rem;">Are your recipes free?</h3>
+                        <p style="color: var(--text-light);">Yes! All recipes on our website are completely free to access and use.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div style="background: white; padding: 3rem; border-radius: var(--border-radius); box-shadow: var(--shadow); text-align: center; margin: 3rem 0;">
+            <h2 style="color: var(--primary-color); margin-bottom: 1rem;">Follow Us on Social Media</h2>
+            <p style="margin-bottom: 2rem; color: var(--text-light);">Stay updated with our latest recipes and cooking tips!</p>
+            <div class="social-links" style="justify-content: center;">
+                <a href="#" style="width: 50px; height: 50px; font-size: 1.2rem;"><i class="fab fa-facebook-f"></i></a>
+                <a href="#" style="width: 50px; height: 50px; font-size: 1.2rem;"><i class="fab fa-instagram"></i></a>
+                <a href="#" style="width: 50px; height: 50px; font-size: 1.2rem;"><i class="fab fa-pinterest-p"></i></a>
+                <a href="#" style="width: 50px; height: 50px; font-size: 1.2rem;"><i class="fab fa-youtube"></i></a>
+                <a href="#" style="width: 50px; height: 50px; font-size: 1.2rem;"><i class="fab fa-tiktok"></i></a>
+            </div>
+        </div>
+    </main>
+
+    <footer>
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3>TastyRecipes</h3>
+                    <p>Discover, cook, and enjoy delicious recipes from around the world.</p>
+                </div>
+                <div class="footer-section">
+                    <h3>Quick Links</h3>
+                    <ul class="footer-links">
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="about.html">About Us</a></li>
+                        <li><a href="contact.html">Contact</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h3>Contact Info</h3>
+                    <p><i class="fas fa-map-marker-alt"></i> 123 Recipe Street, Food City</p>
+                    <p><i class="fas fa-phone"></i> (123) 456-7890</p>
+                    <p><i class="fas fa-envelope"></i> info@tastyrecipes.com</p>
+                </div>
+            </div>
+            <div class="copyright">
+                <p>&copy; 2025 TastyRecipes. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="js/script.js"></script>
+</body>
+</html>

@@ -1,0 +1,212 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Main Course Recipes - Tasty Recipes</title>
+    <link rel="stylesheet" href="../css/style.css">
+    <link rel="stylesheet" href="../css/responsive.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <header>
+        <div class="container">
+            <nav>
+                <a href="../index.html" class="logo">
+                    <i class="fas fa-utensils"></i>
+                    <span>TastyRecipes</span>
+                </a>
+                <button class="mobile-menu-btn" id="mobileMenuBtn">
+                    <i class="fas fa-bars"></i>
+                </button>
+                <ul class="nav-links" id="navLinks">
+                    <li><a href="../index.html">Home</a></li>
+                    <li><a href="vegetarian.html">Vegetarian</a></li>
+                    <li><a href="desserts.html">Desserts</a></li>
+                    <li><a href="quick-meals.html">Quick Meals</a></li>
+                    <li><a href="main-courses.html" class="active">Main Courses</a></li>
+                    <li><a href="../about.html">About</a></li>
+                    <li><a href="../contact.html">Contact</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main class="container">
+        <div class="recipe-header">
+            <h1>Main Course Recipes</h1>
+            <p>Hearty, satisfying dishes perfect for dinner parties and family meals</p>
+        </div>
+
+        <div style="margin: 2rem 0;">
+            <div style="background: white; padding: 2rem; border-radius: var(--border-radius); box-shadow: var(--shadow); margin-bottom: 2rem;">
+                <h2 style="color: var(--primary-color); margin-bottom: 1rem;">Centerpiece Dishes</h2>
+                <p>These are the star attractions of any meal - the dishes that make dinner special. From elegant dinner party fare to comforting family classics, our main course collection features recipes that are sure to impress. Whether you're cooking for two or feeding a crowd, you'll find the perfect centerpiece dish here.</p>
+            </div>
+
+            <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); gap: 2rem; margin: 2rem 0;">
+                <div style="background: linear-gradient(135deg, #F44336, #EF9A9A); color: white; padding: 1.5rem; border-radius: var(--border-radius); text-align: center;">
+                    <i class="fas fa-drumstick-bite" style="font-size: 2.5rem; margin-bottom: 1rem;"></i>
+                    <h3>Protein Focused</h3>
+                    <p>Meat, poultry, fish, and vegetarian protein mains</p>
+                </div>
+                <div style="background: linear-gradient(135deg, #3F51B5, #9FA8DA); color: white; padding: 1.5rem; border-radius: var(--border-radius); text-align: center;">
+                    <i class="fas fa-globe-americas" style="font-size: 2.5rem; margin-bottom: 1rem;"></i>
+                    <h3>Global Cuisine</h3>
+                    <p>Recipes from Italian, Asian, Mexican, and more traditions</p>
+                </div>
+                <div style="background: linear-gradient(135deg, #795548, #BCAAA4); color: white; padding: 1.5rem; border-radius: var(--border-radius); text-align: center;">
+                    <i class="fas fa-utensils" style="font-size: 2.5rem; margin-bottom: 1rem;"></i>
+                    <h3>Comfort Food</h3>
+                    <p>Hearty, satisfying dishes for cozy nights in</p>
+                </div>
+            </div>
+        </div>
+
+        <h2 style="margin: 3rem 0 1.5rem;">Main Course Collection</h2>
+        <div class="recipes-grid">
+            <article class="recipe-card">
+                <img src="../images/pasta-carbonara.jpg" alt="Pasta Carbonara" class="recipe-image">
+                <div class="recipe-content">
+                    <h3 class="recipe-title">Creamy Pasta Carbonara</h3>
+                    <div class="recipe-meta">
+                        <span><i class="fas fa-clock"></i> 30 min</span>
+                        <span><i class="fas fa-fire"></i> Medium</span>
+                        <span><i class="fas fa-utensils"></i> Italian</span>
+                    </div>
+                    <p class="recipe-description">Classic Italian pasta dish with creamy sauce, pancetta, and parmesan cheese.</p>
+                    <a href="../recipes/pasta-carbonara.html" class="btn">View Recipe</a>
+                </div>
+            </article>
+
+            <article class="recipe-card">
+                <img src="https://images.unsplash.com/photo-1565299624946-b28f40a0ae38" alt="Beef Wellington" class="recipe-image">
+                <div class="recipe-content">
+                    <h3 class="recipe-title">Beef Wellington</h3>
+                    <div class="recipe-meta">
+                        <span><i class="fas fa-clock"></i> 2 hours</span>
+                        <span><i class="fas fa-fire"></i> Advanced</span>
+                        <span><i class="fas fa-utensils"></i> British</span>
+                    </div>
+                    <p class="recipe-description">Elegant beef tenderloin wrapped in puff pastry with mushroom duxelles.</p>
+                    <a href="#" class="btn">View Recipe</a>
+                </div>
+            </article>
+
+            <article class="recipe-card">
+                <img src="https://images.unsplash.com/photo-1563379926898-05f4575a45d8" alt="Roast Chicken" class="recipe-image">
+                <div class="recipe-content">
+                    <h3 class="recipe-title">Herb Roasted Chicken</h3>
+                    <div class="recipe-meta">
+                        <span><i class="fas fa-clock"></i> 1.5 hours</span>
+                        <span><i class="fas fa-fire"></i> Medium</span>
+                        <span><i class="fas fa-utensils"></i> American</span>
+                    </div>
+                    <p class="recipe-description">Juicy whole chicken roasted with herbs and vegetables - perfect Sunday dinner.</p>
+                    <a href="#" class="btn">View Recipe</a>
+                </div>
+            </article>
+
+            <article class="recipe-card">
+                <img src="https://images.unsplash.com/photo-1565299507177-b0ac66763828" alt="Salmon" class="recipe-image">
+                <div class="recipe-content">
+                    <h3 class="recipe-title">Honey Glazed Salmon</h3>
+                    <div class="recipe-meta">
+                        <span><i class="fas fa-clock"></i> 25 min</span>
+                        <span><i class="fas fa-fire"></i> Easy</span>
+                        <span><i class="fas fa-utensils"></i> Seafood</span>
+                    </div>
+                    <p class="recipe-description">Pan-seared salmon with sweet honey glaze and lemon butter sauce.</p>
+                    <a href="#" class="btn">View Recipe</a>
+                </div>
+            </article>
+
+            <article class="recipe-card">
+                <img src="https://images.unsplash.com/photo-1594041680534-e8c8cdebd659" alt="Lasagna" class="recipe-image">
+                <div class="recipe-content">
+                    <h3 class="recipe-title">Classic Lasagna</h3>
+                    <div class="recipe-meta">
+                        <span><i class="fas fa-clock"></i> 1.5 hours</span>
+                        <span><i class="fas fa-fire"></i> Medium</span>
+                        <span><i class="fas fa-utensils"></i> Italian</span>
+                    </div>
+                    <p class="recipe-description">Layers of pasta, meat sauce, and three cheeses baked to perfection.</p>
+                    <a href="#" class="btn">View Recipe</a>
+                </div>
+            </article>
+
+            <article class="recipe-card">
+                <img src="https://images.unsplash.com/photo-1565958011703-44f9829ba187" alt="Vegetarian Curry" class="recipe-image">
+                <div class="recipe-content">
+                    <h3 class="recipe-title">Vegetable Curry</h3>
+                    <div class="recipe-meta">
+                        <span><i class="fas fa-clock"></i> 45 min</span>
+                        <span><i class="fas fa-fire"></i> Medium</span>
+                        <span><i class="fas fa-utensils"></i> Indian</span>
+                    </div>
+                    <p class="recipe-description">Spicy coconut milk curry packed with seasonal vegetables and chickpeas.</p>
+                    <a href="#" class="btn">View Recipe</a>
+                </div>
+            </article>
+        </div>
+
+        <div style="background: #f8f9fa; padding: 2rem; border-radius: var(--border-radius); margin: 3rem 0;">
+            <h2 style="color: var(--primary-color); margin-bottom: 1.5rem; text-align: center;">Main Course Planning</h2>
+            <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 2rem; margin-top: 1.5rem;">
+                <div style="text-align: center;">
+                    <div style="font-size: 2rem; color: var(--primary-color); margin-bottom: 1rem;">
+                        <i class="fas fa-balance-scale"></i>
+                    </div>
+                    <h3>Balance Your Plate</h3>
+                    <p>Pair your main course with appropriate sides - starch, vegetables, and sauce should complement each other.</p>
+                </div>
+                <div style="text-align: center;">
+                    <div style="font-size: 2rem; color: var(--primary-color); margin-bottom: 1rem;">
+                        <i class="fas fa-temperature-high"></i>
+                    </div>
+                    <h3>Cooking Temperatures</h3>
+                    <p>Use a meat thermometer to ensure proteins are cooked to safe internal temperatures.</p>
+                </div>
+                <div style="text-align: center;">
+                    <div style="font-size: 2rem; color: var(--primary-color); margin-bottom: 1rem;">
+                        <i class="fas fa-clock"></i>
+                    </div>
+                    <h3>Timing is Everything</h3>
+                    <p>Plan cooking times so all components of your meal finish at the same time.</p>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <footer>
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3>TastyRecipes</h3>
+                    <p>Discover, cook, and enjoy delicious recipes from around the world.</p>
+                </div>
+                <div class="footer-section">
+                    <h3>Quick Links</h3>
+                    <ul class="footer-links">
+                        <li><a href="../index.html">Home</a></li>
+                        <li><a href="../about.html">About Us</a></li>
+                        <li><a href="../contact.html">Contact</a></li>
+                        <li><a href="main-courses.html">Main Course Recipes</a></li>
+                        <li><a href="vegetarian.html">Vegetarian Recipes</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h3>Contact Info</h3>
+                    <p><i class="fas fa-map-marker-alt"></i> 123 Recipe Street, Food City</p>
+                    <p><i class="fas fa-envelope"></i> info@tastyrecipes.com</p>
+                </div>
+            </div>
+            <div class="copyright">
+                <p>&copy; 2025 TastyRecipes. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="../js/script.js"></script>
+</body>
+</html>

@@ -1,0 +1,195 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Vegetarian Recipes - Tasty Recipes</title>
+    <link rel="stylesheet" href="../css/style.css">
+    <link rel="stylesheet" href="../css/responsive.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <header>
+        <div class="container">
+            <nav>
+                <a href="../index.html" class="logo">
+                    <i class="fas fa-utensils"></i>
+                    <span>TastyRecipes</span>
+                </a>
+                <button class="mobile-menu-btn" id="mobileMenuBtn">
+                    <i class="fas fa-bars"></i>
+                </button>
+                <ul class="nav-links" id="navLinks">
+                    <li><a href="../index.html">Home</a></li>
+                    <li><a href="vegetarian.html" class="active">Vegetarian</a></li>
+                    <li><a href="desserts.html">Desserts</a></li>
+                    <li><a href="quick-meals.html">Quick Meals</a></li>
+                    <li><a href="main-courses.html">Main Courses</a></li>
+                    <li><a href="../about.html">About</a></li>
+                    <li><a href="../contact.html">Contact</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main class="container">
+        <div class="recipe-header">
+            <h1>Vegetarian Recipes</h1>
+            <p>Delicious plant-based meals that are both healthy and satisfying</p>
+        </div>
+
+        <div style="margin: 2rem 0;">
+            <div style="background: white; padding: 2rem; border-radius: var(--border-radius); box-shadow: var(--shadow); margin-bottom: 2rem;">
+                <h2 style="color: var(--primary-color); margin-bottom: 1rem;">About Vegetarian Cooking</h2>
+                <p>Vegetarian cuisine focuses on plant-based ingredients while excluding meat. Our collection includes protein-rich meals, fresh salads, hearty mains, and everything in between. Whether you're a lifelong vegetarian or just trying to eat more plants, you'll find plenty of inspiration here.</p>
+            </div>
+
+            <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); gap: 2rem; margin: 2rem 0;">
+                <div style="background: linear-gradient(135deg, #4CAF50, #8BC34A); color: white; padding: 1.5rem; border-radius: var(--border-radius); text-align: center;">
+                    <i class="fas fa-carrot" style="font-size: 2.5rem; margin-bottom: 1rem;"></i>
+                    <h3>Protein-Packed</h3>
+                    <p>Recipes with beans, lentils, tofu, and tempeh</p>
+                </div>
+                <div style="background: linear-gradient(135deg, #FF9800, #FFC107); color: white; padding: 1.5rem; border-radius: var(--border-radius); text-align: center;">
+                    <i class="fas fa-clock" style="font-size: 2.5rem; margin-bottom: 1rem;"></i>
+                    <h3>Quick & Easy</h3>
+                    <p>30 minutes or less preparation time</p>
+                </div>
+                <div style="background: linear-gradient(135deg, #2196F3, #03A9F4); color: white; padding: 1.5rem; border-radius: var(--border-radius); text-align: center;">
+                    <i class="fas fa-seedling" style="font-size: 2.5rem; margin-bottom: 1rem;"></i>
+                    <h3>Seasonal</h3>
+                    <p>Recipes using fresh seasonal produce</p>
+                </div>
+            </div>
+        </div>
+
+        <h2 style="margin: 3rem 0 1.5rem;">Vegetarian Recipe Collection</h2>
+        <div class="recipes-grid">
+            <article class="recipe-card">
+                <img src="https://images.unsplash.com/photo-1512621776951-a57141f2eefd" alt="Vegetable Stir Fry" class="recipe-image">
+                <div class="recipe-content">
+                    <h3 class="recipe-title">Vegetable Stir Fry</h3>
+                    <div class="recipe-meta">
+                        <span><i class="fas fa-clock"></i> 20 min</span>
+                        <span><i class="fas fa-fire"></i> Easy</span>
+                        <span><i class="fas fa-leaf"></i> Vegan Option</span>
+                    </div>
+                    <p class="recipe-description">Colorful vegetables stir-fried in a savory Asian-inspired sauce. Served over rice or noodles.</p>
+                    <a href="../recipes/vegetable-stir-fry.html" class="btn">View Recipe</a>
+                </div>
+            </article>
+
+            <article class="recipe-card">
+                <img src="https://images.unsplash.com/photo-1546069901-ba9599a7e63c" alt="Greek Salad" class="recipe-image">
+                <div class="recipe-content">
+                    <h3 class="recipe-title">Greek Salad</h3>
+                    <div class="recipe-meta">
+                        <span><i class="fas fa-clock"></i> 15 min</span>
+                        <span><i class="fas fa-fire"></i> Easy</span>
+                        <span><i class="fas fa-leaf"></i> Vegetarian</span>
+                    </div>
+                    <p class="recipe-description">Fresh Mediterranean salad with tomatoes, cucumbers, olives, and feta cheese.</p>
+                    <a href="../recipes/greek-salad.html" class="btn">View Recipe</a>
+                </div>
+            </article>
+
+            <article class="recipe-card">
+                <img src="https://images.unsplash.com/photo-1556909114-f6e7ad7d3136" alt="Mushroom Risotto" class="recipe-image">
+                <div class="recipe-content">
+                    <h3 class="recipe-title">Mushroom Risotto</h3>
+                    <div class="recipe-meta">
+                        <span><i class="fas fa-clock"></i> 40 min</span>
+                        <span><i class="fas fa-fire"></i> Medium</span>
+                        <span><i class="fas fa-leaf"></i> Vegetarian</span>
+                    </div>
+                    <p class="recipe-description">Creamy Italian rice dish with wild mushrooms and Parmesan cheese.</p>
+                    <a href="#" class="btn">View Recipe</a>
+                </div>
+            </article>
+
+            <article class="recipe-card">
+                <img src="https://images.unsplash.com/photo-1565958011703-44f9829ba187" alt="Black Bean Burgers" class="recipe-image">
+                <div class="recipe-content">
+                    <h3 class="recipe-title">Black Bean Burgers</h3>
+                    <div class="recipe-meta">
+                        <span><i class="fas fa-clock"></i> 35 min</span>
+                        <span><i class="fas fa-fire"></i> Medium</span>
+                        <span><i class="fas fa-leaf"></i> Vegan</span>
+                    </div>
+                    <p class="recipe-description">Hearty and flavorful veggie burgers made with black beans and spices.</p>
+                    <a href="#" class="btn">View Recipe</a>
+                </div>
+            </article>
+
+            <article class="recipe-card">
+                <img src="https://images.unsplash.com/photo-1513104890138-7c749659a591" alt="Margherita Pizza" class="recipe-image">
+                <div class="recipe-content">
+                    <h3 class="recipe-title">Margherita Pizza</h3>
+                    <div class="recipe-meta">
+                        <span><i class="fas fa-clock"></i> 1 hour</span>
+                        <span><i class="fas fa-fire"></i> Medium</span>
+                        <span><i class="fas fa-leaf"></i> Vegetarian</span>
+                    </div>
+                    <p class="recipe-description">Classic Neapolitan pizza with tomato sauce, fresh mozzarella, and basil.</p>
+                    <a href="#" class="btn">View Recipe</a>
+                </div>
+            </article>
+
+            <article class="recipe-card">
+                <img src="https://images.unsplash.com/photo-1563379926898-05f4575a45d8" alt="Vegetable Curry" class="recipe-image">
+                <div class="recipe-content">
+                    <h3 class="recipe-title">Vegetable Curry</h3>
+                    <div class="recipe-meta">
+                        <span><i class="fas fa-clock"></i> 30 min</span>
+                        <span><i class="fas fa-fire"></i> Easy</span>
+                        <span><i class="fas fa-leaf"></i> Vegan</span>
+                    </div>
+                    <p class="recipe-description">Spicy coconut milk curry packed with seasonal vegetables and chickpeas.</p>
+                    <a href="#" class="btn">View Recipe</a>
+                </div>
+            </article>
+        </div>
+
+        <div style="background: #f8f9fa; padding: 2rem; border-radius: var(--border-radius); margin: 3rem 0; text-align: center;">
+            <h2 style="color: var(--primary-color); margin-bottom: 1rem;">Looking for More?</h2>
+            <p style="margin-bottom: 1.5rem;">Explore our other recipe categories for more cooking inspiration!</p>
+            <div style="display: flex; gap: 1rem; justify-content: center; flex-wrap: wrap;">
+                <a href="desserts.html" class="btn btn-secondary">Desserts</a>
+                <a href="quick-meals.html" class="btn btn-secondary">Quick Meals</a>
+                <a href="main-courses.html" class="btn btn-secondary">Main Courses</a>
+            </div>
+        </div>
+    </main>
+
+    <footer>
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3>TastyRecipes</h3>
+                    <p>Discover, cook, and enjoy delicious recipes from around the world.</p>
+                </div>
+                <div class="footer-section">
+                    <h3>Quick Links</h3>
+                    <ul class="footer-links">
+                        <li><a href="../index.html">Home</a></li>
+                        <li><a href="../about.html">About Us</a></li>
+                        <li><a href="../contact.html">Contact</a></li>
+                        <li><a href="vegetarian.html">Vegetarian Recipes</a></li>
+                        <li><a href="desserts.html">Dessert Recipes</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h3>Contact Info</h3>
+                    <p><i class="fas fa-map-marker-alt"></i> 123 Recipe Street, Food City</p>
+                    <p><i class="fas fa-envelope"></i> info@tastyrecipes.com</p>
+                </div>
+            </div>
+            <div class="copyright">
+                <p>&copy; 2025 TastyRecipes. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="../js/script.js"></script>
+</body>
+</html>

@@ -1,0 +1,212 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Quick Meal Recipes - Tasty Recipes</title>
+    <link rel="stylesheet" href="../css/style.css">
+    <link rel="stylesheet" href="../css/responsive.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <header>
+        <div class="container">
+            <nav>
+                <a href="../index.html" class="logo">
+                    <i class="fas fa-utensils"></i>
+                    <span>TastyRecipes</span>
+                </a>
+                <button class="mobile-menu-btn" id="mobileMenuBtn">
+                    <i class="fas fa-bars"></i>
+                </button>
+                <ul class="nav-links" id="navLinks">
+                    <li><a href="../index.html">Home</a></li>
+                    <li><a href="vegetarian.html">Vegetarian</a></li>
+                    <li><a href="desserts.html">Desserts</a></li>
+                    <li><a href="quick-meals.html" class="active">Quick Meals</a></li>
+                    <li><a href="main-courses.html">Main Courses</a></li>
+                    <li><a href="../about.html">About</a></li>
+                    <li><a href="../contact.html">Contact</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main class="container">
+        <div class="recipe-header">
+            <h1>Quick Meal Recipes</h1>
+            <p>Delicious meals ready in 30 minutes or less - perfect for busy weeknights</p>
+        </div>
+
+        <div style="margin: 2rem 0;">
+            <div style="background: white; padding: 2rem; border-radius: var(--border-radius); box-shadow: var(--shadow); margin-bottom: 2rem;">
+                <h2 style="color: var(--primary-color); margin-bottom: 1rem;">Fast & Flavorful</h2>
+                <p>Who says quick meals have to be boring? Our collection of 30-minute recipes proves you can create delicious, satisfying meals even on your busiest days. From one-pan wonders to speedy stir-fries, these recipes are designed for efficiency without compromising on taste.</p>
+            </div>
+
+            <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); gap: 2rem; margin: 2rem 0;">
+                <div style="background: linear-gradient(135deg, #00BCD4, #80DEEA); color: white; padding: 1.5rem; border-radius: var(--border-radius); text-align: center;">
+                    <i class="fas fa-stopwatch" style="font-size: 2.5rem; margin-bottom: 1rem;"></i>
+                    <h3>Under 15 Minutes</h3>
+                    <p>Super quick meals for when you're really in a hurry</p>
+                </div>
+                <div style="background: linear-gradient(135deg, #4CAF50, #A5D6A7); color: white; padding: 1.5rem; border-radius: var(--border-radius); text-align: center;">
+                    <i class="fas fa-utensils" style="font-size: 2.5rem; margin-bottom: 1rem;"></i>
+                    <h3>One-Pan Meals</h3>
+                    <p>Minimal cleanup with maximum flavor</p>
+                </div>
+                <div style="background: linear-gradient(135deg, #FF9800, #FFCC80); color: white; padding: 1.5rem; border-radius: var(--border-radius); text-align: center;">
+                    <i class="fas fa-mortar-pestle" style="font-size: 2.5rem; margin-bottom: 1rem;"></i>
+                    <h3>5 Ingredients or Less</h3>
+                    <p>Simple recipes with minimal ingredients</p>
+                </div>
+            </div>
+        </div>
+
+        <h2 style="margin: 3rem 0 1.5rem;">Quick Meal Collection</h2>
+        <div class="recipes-grid">
+            <article class="recipe-card">
+                <img src="../images/pasta-carbonara.jpg" alt="Pasta Carbonara" class="recipe-image">
+                <div class="recipe-content">
+                    <h3 class="recipe-title">Quick Pasta Carbonara</h3>
+                    <div class="recipe-meta">
+                        <span><i class="fas fa-clock"></i> 20 min</span>
+                        <span><i class="fas fa-fire"></i> Easy</span>
+                        <span><i class="fas fa-utensils"></i> Main Course</span>
+                    </div>
+                    <p class="recipe-description">Classic Italian pasta with creamy sauce ready in just 20 minutes.</p>
+                    <a href="../recipes/pasta-carbonara.html" class="btn">View Recipe</a>
+                </div>
+            </article>
+
+            <article class="recipe-card">
+                <img src="../images/guacamole.jpg" alt="Guacamole" class="recipe-image">
+                <div class="recipe-content">
+                    <h3 class="recipe-title">Fresh Guacamole</h3>
+                    <div class="recipe-meta">
+                        <span><i class="fas fa-clock"></i> 10 min</span>
+                        <span><i class="fas fa-fire"></i> Easy</span>
+                        <span><i class="fas fa-utensils"></i> Appetizer</span>
+                    </div>
+                    <p class="recipe-description">Quick and easy homemade guacamole with fresh avocado and lime.</p>
+                    <a href="../recipes/guacamole.html" class="btn">View Recipe</a>
+                </div>
+            </article>
+
+            <article class="recipe-card">
+                <img src="https://images.unsplash.com/photo-1513104890138-7c749659a591" alt="Quesadillas" class="recipe-image">
+                <div class="recipe-content">
+                    <h3 class="recipe-title">Cheese Quesadillas</h3>
+                    <div class="recipe-meta">
+                        <span><i class="fas fa-clock"></i> 15 min</span>
+                        <span><i class="fas fa-fire"></i> Easy</span>
+                        <span><i class="fas fa-utensils"></i> Snack</span>
+                    </div>
+                    <p class="recipe-description">Crispy tortillas filled with melted cheese - ready in minutes!</p>
+                    <a href="#" class="btn">View Recipe</a>
+                </div>
+            </article>
+
+            <article class="recipe-card">
+                <img src="https://images.unsplash.com/photo-1565958011703-44f9829ba187" alt="Stir Fry" class="recipe-image">
+                <div class="recipe-content">
+                    <h3 class="recipe-title">Chicken Stir Fry</h3>
+                    <div class="recipe-meta">
+                        <span><i class="fas fa-clock"></i> 25 min</span>
+                        <span><i class="fas fa-fire"></i> Easy</span>
+                        <span><i class="fas fa-utensils"></i> Main Course</span>
+                    </div>
+                    <p class="recipe-description">Colorful vegetables and chicken in a savory sauce over rice.</p>
+                    <a href="#" class="btn">View Recipe</a>
+                </div>
+            </article>
+
+            <article class="recipe-card">
+                <img src="https://images.unsplash.com/photo-1563379926898-05f4575a45d8" alt="Omelette" class="recipe-image">
+                <div class="recipe-content">
+                    <h3 class="recipe-title">Fluffy Cheese Omelette</h3>
+                    <div class="recipe-meta">
+                        <span><i class="fas fa-clock"></i> 10 min</span>
+                        <span><i class="fas fa-fire"></i> Easy</span>
+                        <span><i class="fas fa-utensils"></i> Breakfast</span>
+                    </div>
+                    <p class="recipe-description">Light and fluffy omelette filled with cheese and herbs.</p>
+                    <a href="#" class="btn">View Recipe</a>
+                </div>
+            </article>
+
+            <article class="recipe-card">
+                <img src="https://images.unsplash.com/photo-1546069901-ba9599a7e63c" alt="Salad" class="recipe-image">
+                <div class="recipe-content">
+                    <h3 class="recipe-title">Caprese Salad</h3>
+                    <div class="recipe-meta">
+                        <span><i class="fas fa-clock"></i> 10 min</span>
+                        <span><i class="fas fa-fire"></i> Easy</span>
+                        <span><i class="fas fa-utensils"></i> Salad</span>
+                    </div>
+                    <p class="recipe-description">Fresh tomatoes, mozzarella, and basil with balsamic glaze.</p>
+                    <a href="#" class="btn">View Recipe</a>
+                </div>
+            </article>
+        </div>
+
+        <div style="background: #f8f9fa; padding: 2rem; border-radius: var(--border-radius); margin: 3rem 0;">
+            <h2 style="color: var(--primary-color); margin-bottom: 1.5rem; text-align: center;">Quick Cooking Tips</h2>
+            <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 2rem; margin-top: 1.5rem;">
+                <div style="text-align: center;">
+                    <div style="font-size: 2rem; color: var(--primary-color); margin-bottom: 1rem;">
+                        <i class="fas fa-cut"></i>
+                    </div>
+                    <h3>Prep in Advance</h3>
+                    <p>Chop vegetables and measure ingredients ahead of time for even faster cooking.</p>
+                </div>
+                <div style="text-align: center;">
+                    <div style="font-size: 2rem; color: var(--primary-color); margin-bottom: 1rem;">
+                        <i class="fas fa-temperature-high"></i>
+                    </div>
+                    <h3>High Heat Cooking</h3>
+                    <p>Use high heat for stir-fries and sautés to cook food quickly while preserving texture.</p>
+                </div>
+                <div style="text-align: center;">
+                    <div style="font-size: 2rem; color: var(--primary-color); margin-bottom: 1rem;">
+                        <i class="fas fa-box-open"></i>
+                    </div>
+                    <h3>Pantry Staples</h3>
+                    <p>Keep canned beans, pasta, and jarred sauces on hand for last-minute meals.</p>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <footer>
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3>TastyRecipes</h3>
+                    <p>Discover, cook, and enjoy delicious recipes from around the world.</p>
+                </div>
+                <div class="footer-section">
+                    <h3>Quick Links</h3>
+                    <ul class="footer-links">
+                        <li><a href="../index.html">Home</a></li>
+                        <li><a href="../about.html">About Us</a></li>
+                        <li><a href="../contact.html">Contact</a></li>
+                        <li><a href="quick-meals.html">Quick Meal Recipes</a></li>
+                        <li><a href="vegetarian.html">Vegetarian Recipes</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h3>Contact Info</h3>
+                    <p><i class="fas fa-map-marker-alt"></i> 123 Recipe Street, Food City</p>
+                    <p><i class="fas fa-envelope"></i> info@tastyrecipes.com</p>
+                </div>
+            </div>
+            <div class="copyright">
+                <p>&copy; 2025 TastyRecipes. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="../js/script.js"></script>
+</body>
+</html>

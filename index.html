@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tasty Recipes - Delicious Recipes for Every Occasion</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/responsive.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <header>
+        <div class="container">
+            <nav>
+                <a href="index.html" class="logo">
+                    <i class="fas fa-utensils"></i>
+                    <span>TastyRecipes</span>
+                </a>
+                <button class="mobile-menu-btn" id="mobileMenuBtn">
+                    <i class="fas fa-bars"></i>
+                </button>
+                <ul class="nav-links" id="navLinks">
+                    <li><a href="index.html" class="active">Home</a></li>
+                    <li><a href="categories/vegetarian.html">Vegetarian</a></li>
+                    <li><a href="categories/desserts.html">Desserts</a></li>
+                    <li><a href="categories/quick-meals.html">Quick Meals</a></li>
+                    <li><a href="categories/main-courses.html">Main Courses</a></li>
+                    <li><a href="about.html">About</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <section class="hero">
+        <div class="container">
+            <h1>Discover Amazing Recipes</h1>
+            <p>Browse through our collection of delicious, easy-to-follow recipes for every skill level and occasion.</p>
+            <div class="search-box">
+                <input type="text" placeholder="Search for recipes..." id="searchInput">
+                <button onclick="searchRecipes()">
+                    <i class="fas fa-search"></i> Search
+                </button>
+            </div>
+        </div>
+    </section>
+
+    <section class="container">
+        <h2>Featured Recipes</h2>
+        <div class="recipes-grid" id="recipesGrid">
+            <!-- Filled by JavaScript -->
+        </div>
+    </section>
+
+    <section class="categories container">
+        <h2>Browse by Category</h2>
+        <div class="categories-grid">
+            <a href="categories/vegetarian.html" class="category-card">
+                <div class="category-icon">
+                    <i class="fas fa-leaf"></i>
+                </div>
+                <h3>Vegetarian</h3>
+                <p>Healthy plant-based meals</p>
+            </a>
+            <a href="categories/desserts.html" class="category-card">
+                <div class="category-icon">
+                    <i class="fas fa-ice-cream"></i>
+                </div>
+                <h3>Desserts</h3>
+                <p>Sweet treats & baked goods</p>
+            </a>
+            <a href="categories/quick-meals.html" class="category-card">
+                <div class="category-icon">
+                    <i class="fas fa-clock"></i>
+                </div>
+                <h3>Quick Meals</h3>
+                <p>Under 30 minutes</p>
+            </a>
+            <a href="categories/main-courses.html" class="category-card">
+                <div class="category-icon">
+                    <i class="fas fa-fire"></i>
+                </div>
+                <h3>Main Courses</h3>
+                <p>Hearty dinner recipes</p>
+            </a>
+        </div>
+    </section>
+
+    <section class="container">
+        <div class="newsletter-form">
+            <h2>Subscribe to Our Newsletter</h2>
+            <p>Get weekly recipe inspiration delivered to your inbox!</p>
+            <form id="newsletterForm">
+                <div class="form-group">
+                    <input type="email" placeholder="Your email address" required>
+                </div>
+                <button type="submit" class="btn">Subscribe</button>
+            </form>
+        </div>
+    </section>
+
+    <footer>
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3>TastyRecipes</h3>
+                    <p>Discover, cook, and enjoy delicious recipes from around the world.</p>
+                    <div class="social-links">
+                        <a href="#"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                        <a href="#"><i class="fab fa-pinterest-p"></i></a>
+                        <a href="#"><i class="fab fa-youtube"></i></a>
+                    </div>
+                </div>
+                <div class="footer-section">
+                    <h3>Quick Links</h3>
+                    <ul class="footer-links">
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="about.html">About Us</a></li>
+                        <li><a href="contact.html">Contact</a></li>
+                        <li><a href="categories/vegetarian.html">Vegetarian Recipes</a></li>
+                        <li><a href="categories/desserts.html">Dessert Recipes</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h3>Contact Info</h3>
+                    <p><i class="fas fa-map-marker-alt"></i> 123 Recipe Street, Food City</p>
+                    <p><i class="fas fa-phone"></i> (123) 456-7890</p>
+                    <p><i class="fas fa-envelope"></i> info@tastyrecipes.com</p>
+                </div>
+            </div>
+            <div class="copyright">
+                <p>&copy; 2025 TastyRecipes. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="js/script.js"></script>
+</body>
+</html>

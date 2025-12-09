@@ -1,0 +1,173 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Creamy Pasta Carbonara Recipe - Tasty Recipes</title>
+    <link rel="stylesheet" href="../css/style.css">
+    <link rel="stylesheet" href="../css/responsive.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <header>
+        <div class="container">
+            <nav>
+                <a href="../index.html" class="logo">
+                    <i class="fas fa-utensils"></i>
+                    <span>TastyRecipes</span>
+                </a>
+                <button class="mobile-menu-btn" id="mobileMenuBtn">
+                    <i class="fas fa-bars"></i>
+                </button>
+                <ul class="nav-links" id="navLinks">
+                    <li><a href="../index.html">Home</a></li>
+                    <li><a href="../categories/vegetarian.html">Vegetarian</a></li>
+                    <li><a href="../categories/desserts.html">Desserts</a></li>
+                    <li><a href="../categories/quick-meals.html">Quick Meals</a></li>
+                    <li><a href="../categories/main-courses.html">Main Courses</a></li>
+                    <li><a href="../about.html">About</a></li>
+                    <li><a href="../contact.html">Contact</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main class="container">
+        <div class="recipe-header">
+            <h1>Creamy Pasta Carbonara</h1>
+            <p>Classic Italian pasta dish with creamy sauce, pancetta, and parmesan cheese</p>
+            <div class="recipe-stats">
+                <span><i class="fas fa-clock"></i> Prep: 10 min | Cook: 20 min</span>
+                <span><i class="fas fa-user-friends"></i> Serves: 4</span>
+                <span><i class="fas fa-fire"></i> Difficulty: Medium</span>
+                <span><i class="fas fa-utensils"></i> Category: Main Course</span>
+            </div>
+            <div style="display: flex; gap: 1rem; margin-top: 1.5rem;">
+                <button class="btn" onclick="printRecipe()">
+                    <i class="fas fa-print"></i> Print Recipe
+                </button>
+                <button class="btn btn-secondary" onclick="toggleFavorite(1)">
+                    <i class="fas fa-heart"></i> Save to Favorites
+                </button>
+                <button class="btn" onclick="startTimer(20)">
+                    <i class="fas fa-clock"></i> Start Timer
+                </button>
+            </div>
+        </div>
+
+        <div class="recipe-main">
+            <div class="instructions">
+                <h2>Instructions</h2>
+                <ol>
+                    <li>Bring a large pot of salted water to boil. Add spaghetti and cook according to package directions until al dente.</li>
+                    <li>While pasta cooks, heat olive oil in a large skillet over medium heat. Add pancetta and cook until crispy, about 5-7 minutes.</li>
+                    <li>In a medium bowl, whisk together eggs, Parmesan cheese, and black pepper until well combined.</li>
+                    <li>Reserve 1 cup of pasta water, then drain spaghetti.</li>
+                    <li>Working quickly, add hot spaghetti to the skillet with pancetta. Remove from heat.</li>
+                    <li>Pour egg mixture over spaghetti, tossing quickly to coat pasta. The heat from the pasta will cook the eggs and create a creamy sauce.</li>
+                    <li>Add reserved pasta water a tablespoon at a time if sauce is too thick.</li>
+                    <li>Season with salt and additional pepper to taste.</li>
+                    <li>Serve immediately topped with extra Parmesan cheese and parsley.</li>
+                </ol>
+                
+                <h2 style="margin-top: 2rem;">Tips & Notes</h2>
+                <ul style="list-style: none; padding-left: 0;">
+                    <li style="margin-bottom: 0.5rem;"><i class="fas fa-lightbulb" style="color: var(--secondary-color);"></i> Use fresh eggs and good quality Parmesan for best results</li>
+                    <li style="margin-bottom: 0.5rem;"><i class="fas fa-lightbulb" style="color: var(--secondary-color);"></i> Don't skip reserving pasta water - it helps create the perfect sauce consistency</li>
+                    <li style="margin-bottom: 0.5rem;"><i class="fas fa-lightbulb" style="color: var(--secondary-color);"></i> For a vegetarian version, substitute pancetta with sautéed mushrooms</li>
+                </ul>
+            </div>
+
+            <div class="ingredients">
+                <h2>Ingredients</h2>
+                <ul>
+                    <li>400g spaghetti</li>
+                    <li>200g pancetta or guanciale, diced</li>
+                    <li>4 large eggs</li>
+                    <li>1 cup grated Parmesan cheese</li>
+                    <li>2 cloves garlic, minced</li>
+                    <li>Freshly ground black pepper</li>
+                    <li>Salt to taste</li>
+                    <li>2 tbsp olive oil</li>
+                    <li>Fresh parsley, chopped (for garnish)</li>
+                </ul>
+                
+                <h2 style="margin-top: 2rem;">Nutrition Information</h2>
+                <div style="background: #f8f9fa; padding: 1rem; border-radius: var(--border-radius);">
+                    <p style="margin-bottom: 0.5rem;"><strong>Per serving:</strong> 650 calories</p>
+                    <p style="margin-bottom: 0.5rem;"><strong>Protein:</strong> 28g | <strong>Carbs:</strong> 75g | <strong>Fat:</strong> 25g</p>
+                    <p><strong>Fiber:</strong> 3g | <strong>Sugar:</strong> 3g</p>
+                </div>
+                
+                <h2 style="margin-top: 2rem;">Video Tutorial</h2>
+                <div style="background: #f0f0f0; height: 200px; border-radius: var(--border-radius); display: flex; align-items: center; justify-content: center; margin-bottom: 1rem;">
+                    <i class="fas fa-play-circle" style="font-size: 3rem; color: var(--primary-color);"></i>
+                </div>
+                <p style="text-align: center; color: var(--text-light);">Watch step-by-step video instructions</p>
+            </div>
+        </div>
+
+        <div style="background: white; padding: 2rem; border-radius: var(--border-radius); box-shadow: var(--shadow); margin: 3rem 0;">
+            <h2 style="color: var(--primary-color); margin-bottom: 1.5rem;">Similar Recipes</h2>
+            <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 1.5rem;">
+                <a href="chocolate-cake.html" style="text-decoration: none; color: inherit;">
+                    <div style="background: #f8f9fa; padding: 1.5rem; border-radius: var(--border-radius); text-align: center; transition: var(--transition);">
+                        <div style="font-size: 2rem; color: var(--primary-color); margin-bottom: 0.5rem;">
+                            <i class="fas fa-ice-cream"></i>
+                        </div>
+                        <h3>Chocolate Cake</h3>
+                        <p style="color: var(--text-light); font-size: 0.9rem;">Rich and decadent dessert</p>
+                    </div>
+                </a>
+                <a href="vegetable-stir-fry.html" style="text-decoration: none; color: inherit;">
+                    <div style="background: #f8f9fa; padding: 1.5rem; border-radius: var(--border-radius); text-align: center; transition: var(--transition);">
+                        <div style="font-size: 2rem; color: var(--primary-color); margin-bottom: 0.5rem;">
+                            <i class="fas fa-carrot"></i>
+                        </div>
+                        <h3>Vegetable Stir Fry</h3>
+                        <p style="color: var(--text-light); font-size: 0.9rem;">Quick and healthy meal</p>
+                    </div>
+                </a>
+                <a href="greek-salad.html" style="text-decoration: none; color: inherit;">
+                    <div style="background: #f8f9fa; padding: 1.5rem; border-radius: var(--border-radius); text-align: center; transition: var(--transition);">
+                        <div style="font-size: 2rem; color: var(--primary-color); margin-bottom: 0.5rem;">
+                            <i class="fas fa-leaf"></i>
+                        </div>
+                        <h3>Greek Salad</h3>
+                        <p style="color: var(--text-light); font-size: 0.9rem;">Fresh Mediterranean salad</p>
+                    </div>
+                </a>
+            </div>
+        </div>
+    </main>
+
+    <footer>
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3>TastyRecipes</h3>
+                    <p>Discover, cook, and enjoy delicious recipes from around the world.</p>
+                </div>
+                <div class="footer-section">
+                    <h3>Quick Links</h3>
+                    <ul class="footer-links">
+                        <li><a href="../index.html">Home</a></li>
+                        <li><a href="../about.html">About Us</a></li>
+                        <li><a href="../contact.html">Contact</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h3>Contact Info</h3>
+                    <p><i class="fas fa-map-marker-alt"></i> 123 Recipe Street, Food City</p>
+                    <p><i class="fas fa-envelope"></i> info@tastyrecipes.com</p>
+                </div>
+            </div>
+            <div class="copyright">
+                <p>&copy; 2025 TastyRecipes. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="../js/script.js"></script>
+</body>
+</html>

@@ -1,0 +1,166 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Greek Salad Recipe - Tasty Recipes</title>
+    <link rel="stylesheet" href="../css/style.css">
+    <link rel="stylesheet" href="../css/responsive.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <header>
+        <div class="container">
+            <nav>
+                <a href="../index.html" class="logo">
+                    <i class="fas fa-utensils"></i>
+                    <span>TastyRecipes</span>
+                </a>
+                <button class="mobile-menu-btn" id="mobileMenuBtn">
+                    <i class="fas fa-bars"></i>
+                </button>
+                <ul class="nav-links" id="navLinks">
+                    <li><a href="../index.html">Home</a></li>
+                    <li><a href="../categories/vegetarian.html">Vegetarian</a></li>
+                    <li><a href="../categories/desserts.html">Desserts</a></li>
+                    <li><a href="../categories/quick-meals.html">Quick Meals</a></li>
+                    <li><a href="../categories/main-courses.html">Main Courses</a></li>
+                    <li><a href="../about.html">About</a></li>
+                    <li><a href="../contact.html">Contact</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main class="container">
+        <div class="recipe-header">
+            <h1>Greek Salad</h1>
+            <p>Fresh Mediterranean salad with tomatoes, cucumbers, olives, and feta cheese</p>
+            <div class="recipe-stats">
+                <span><i class="fas fa-clock"></i> Prep: 15 min | Cook: 0 min</span>
+                <span><i class="fas fa-user-friends"></i> Serves: 4</span>
+                <span><i class="fas fa-fire"></i> Difficulty: Easy</span>
+                <span><i class="fas fa-utensils"></i> Category: Salad</span>
+            </div>
+            <div style="display: flex; gap: 1rem; margin-top: 1.5rem;">
+                <button class="btn" onclick="printRecipe()">
+                    <i class="fas fa-print"></i> Print Recipe
+                </button>
+                <button class="btn btn-secondary" onclick="toggleFavorite(5)">
+                    <i class="fas fa-heart"></i> Save to Favorites
+                </button>
+            </div>
+        </div>
+
+        <div class="recipe-main">
+            <div class="instructions">
+                <h2>Instructions</h2>
+                <ol>
+                    <li>Chop tomatoes, cucumbers, and red onion into bite-sized pieces.</li>
+                    <li>In a large salad bowl, combine tomatoes, cucumbers, red onion, bell pepper, and olives.</li>
+                    <li>Crumble feta cheese over the vegetable mixture.</li>
+                    <li>In a small bowl, whisk together olive oil, red wine vinegar, lemon juice, garlic, oregano, salt, and pepper.</li>
+                    <li>Pour dressing over the salad and toss gently to combine.</li>
+                    <li>Let the salad sit for 10-15 minutes to allow flavors to meld.</li>
+                    <li>Just before serving, add fresh oregano leaves if using.</li>
+                    <li>Serve immediately as a side dish or add grilled chicken or shrimp to make it a main course.</li>
+                </ol>
+                
+                <h2 style="margin-top: 2rem;">Tips & Notes</h2>
+                <ul style="list-style: none; padding-left: 0;">
+                    <li style="margin-bottom: 0.5rem;"><i class="fas fa-lightbulb" style="color: var(--secondary-color);"></i> Use ripe, in-season tomatoes for the best flavor</li>
+                    <li style="margin-bottom: 0.5rem;"><i class="fas fa-lightbulb" style="color: var(--secondary-color);"></i> For authentic flavor, use Greek feta cheese and Kalamata olives</li>
+                    <li style="margin-bottom: 0.5rem;"><i class="fas fa-lightbulb" style="color: var(--secondary-color);"></i> Don't dress the salad too far in advance to prevent vegetables from getting soggy</li>
+                    <li><i class="fas fa-lightbulb" style="color: var(--secondary-color);"></i> Add chickpeas or grilled chicken for extra protein</li>
+                </ul>
+            </div>
+
+            <div class="ingredients">
+                <h2>Ingredients</h2>
+                <ul>
+                    <li>4 large ripe tomatoes</li>
+                    <li>1 English cucumber</li>
+                    <li>1 red onion</li>
+                    <li>1 green bell pepper</li>
+                    <li>1 cup Kalamata olives</li>
+                    <li>200g feta cheese</li>
+                    <li>¼ cup extra virgin olive oil</li>
+                    <li>2 tablespoons red wine vinegar</li>
+                    <li>1 tablespoon fresh lemon juice</li>
+                    <li>2 cloves garlic, minced</li>
+                    <li>1 teaspoon dried oregano</li>
+                    <li>Salt and freshly ground black pepper to taste</li>
+                    <li>Fresh oregano leaves for garnish (optional)</li>
+                </ul>
+                
+                <h2 style="margin-top: 2rem;">Nutrition Information</h2>
+                <div style="background: #f8f9fa; padding: 1rem; border-radius: var(--border-radius);">
+                    <p style="margin-bottom: 0.5rem;"><strong>Per serving:</strong> 280 calories</p>
+                    <p style="margin-bottom: 0.5rem;"><strong>Protein:</strong> 8g | <strong>Carbs:</strong> 12g | <strong>Fat:</strong> 22g</p>
+                    <p><strong>Fiber:</strong> 3g | <strong>Sugar:</strong> 7g</p>
+                </div>
+                
+                <h2 style="margin-top: 2rem;">Make it a Meal</h2>
+                <ul style="list-style: none; padding-left: 0;">
+                    <li style="margin-bottom: 0.5rem;"><i class="fas fa-utensils" style="color: var(--secondary-color);"></i> Serve with grilled chicken or fish</li>
+                    <li style="margin-bottom: 0.5rem;"><i class="fas fa-utensils" style="color: var(--secondary-color);"></i> Add a side of pita bread and hummus</li>
+                    <li><i class="fas fa-utensils" style="color: var(--secondary-color);"></i> Pair with lemon rice or orzo pasta</li>
+                </ul>
+            </div>
+        </div>
+
+        <div style="background: white; padding: 2rem; border-radius: var(--border-radius); box-shadow: var(--shadow); margin: 3rem 0;">
+            <h2 style="color: var(--primary-color); margin-bottom: 1.5rem;">Mediterranean Recipes</h2>
+            <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 1.5rem;">
+                <a href="pasta-carbonara.html" style="text-decoration: none; color: inherit;">
+                    <div style="background: #f8f9fa; padding: 1.5rem; border-radius: var(--border-radius); text-align: center; transition: var(--transition);">
+                        <div style="font-size: 2rem; color: var(--primary-color); margin-bottom: 0.5rem;">
+                            <i class="fas fa-pasta"></i>
+                        </div>
+                        <h3>Pasta Carbonara</h3>
+                        <p style="color: var(--text-light); font-size: 0.9rem;">Classic Italian pasta</p>
+                    </div>
+                </a>
+                <a href="guacamole.html" style="text-decoration: none; color: inherit;">
+                    <div style="background: #f8f9fa; padding: 1.5rem; border-radius: var(--border-radius); text-align: center; transition: var(--transition);">
+                        <div style="font-size: 2rem; color: var(--primary-color); margin-bottom: 0.5rem;">
+                            <i class="fas fa-avocado"></i>
+                        </div>
+                        <h3>Guacamole</h3>
+                        <p style="color: var(--text-light); font-size: 0.9rem;">Fresh Mexican dip</p>
+                    </div>
+                </a>
+            </div>
+        </div>
+    </main>
+
+    <footer>
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3>TastyRecipes</h3>
+                    <p>Discover, cook, and enjoy delicious recipes from around the world.</p>
+                </div>
+                <div class="footer-section">
+                    <h3>Quick Links</h3>
+                    <ul class="footer-links">
+                        <li><a href="../index.html">Home</a></li>
+                        <li><a href="../about.html">About Us</a></li>
+                        <li><a href="../contact.html">Contact</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h3>Contact Info</h3>
+                    <p><i class="fas fa-map-marker-alt"></i> 123 Recipe Street, Food City</p>
+                    <p><i class="fas fa-envelope"></i> info@tastyrecipes.com</p>
+                </div>
+            </div>
+            <div class="copyright">
+                <p>&copy; 2025 TastyRecipes. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="../js/script.js"></script>
+</body>
+</html>
